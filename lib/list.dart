@@ -25,19 +25,23 @@ class _ListPageState extends State<ListPage> {
           itemCount: items.length,
           itemBuilder: (context, index) {
             return Padding(
-              padding: const EdgeInsetsGeometry.symmetric(
-                horizontal: 8,
-                vertical: 4,
-              ),
-              child: ListTile(
-              leading: Icon(Icons.account_box, color: Colors.amber),
-              title: Text(
-                items[index],
-                style: TextStyle(color: const Color.fromARGB(255, 67, 97, 66)),
-              ),
-              trailing: Icon(
-                Icons.arrow_forward,
-                color: const Color.fromARGB(255, 6, 6, 6),
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+              child: Container(
+                decoration: BoxDecoration(
+                  border: Border.all(color: Colors.grey.shade300, width: 1),
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                child: ListTile(
+                  leading: const Icon(Icons.account_box, color: Colors.blue),
+                  title: Text(
+                    items[index],
+                    style: const TextStyle(color: Color.fromARGB(255, 9, 9, 9)),
+                  ),
+                  trailing: const Icon(
+                    Icons.arrow_forward,
+                    color: Color.fromARGB(255, 6, 6, 6),
+                  ),
+                ),
               ),
             );
           },
